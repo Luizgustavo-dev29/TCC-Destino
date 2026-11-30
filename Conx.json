@@ -1,0 +1,7 @@
+{
+    "host": "34.95.165.250",
+    "user": "marcelo",
+    "password": "root",
+    "database": "skill_journey",
+    "port": 3306
+}
